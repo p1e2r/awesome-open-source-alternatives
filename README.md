@@ -456,6 +456,7 @@ Curating the best open-source alternatives for famous apps.
 - [Apache Guacamole](https://github.com/apache/guacamole-server)
 - [MeshCentral](https://github.com/Ylianst/MeshCentral)
 - [RustDesk](https://github.com/rustdesk/rustdesk)
+- [tether](https://github.com/p1e2r/tether) - Self-hosted, with a web console, user accounts and single sign-on.
 
 ## Developer Tools
 
